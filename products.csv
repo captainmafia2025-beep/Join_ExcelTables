@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price
+101,Laptop,Electronics,850.0
+102,Wireless Mouse,Accessories,25.0
+103,Keyboard,Accessories,45.0
+104,Monitor,Electronics,220.0
+105,USB-C Hub,Accessories,35.0
