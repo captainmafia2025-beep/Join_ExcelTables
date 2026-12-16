@@ -1,0 +1,6 @@
+customer_id,customer_name,email,city,signup_date
+1,Juan Dela Cruz,juan@example.com,Manila,2026-01-15
+2,Maria Santos,maria@example.com,Quezon City,2026-01-20
+3,Pedro Reyes,pedro@example.com,Cebu City,2026-02-05
+4,Ana Garcia,ana@example.com,Davao City,2026-02-18
+5,Luis Tan,luis@example.com,Pasig,2026-03-02
